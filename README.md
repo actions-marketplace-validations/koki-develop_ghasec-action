@@ -6,7 +6,7 @@ A GitHub Action to run [ghasec](https://github.com/koki-develop/ghasec), a secur
 
 <!-- x-release-please-start-version -->
 ```yaml
-- uses: koki-develop/ghasec-action@v1.0.2
+- uses: koki-develop/ghasec-action@v1.1.1
 ```
 <!-- x-release-please-end -->
 
@@ -17,6 +17,7 @@ A GitHub Action to run [ghasec](https://github.com/koki-develop/ghasec), a secur
 | `version` | Version of ghasec to install (e.g. `X.Y.Z`, `vX.Y.Z`, or `latest`) | `latest` |
 | `github-token` | GitHub token for API requests (to avoid rate limiting) | `${{ github.token }}` |
 | `online` | Enable rules that require network access | `false` |
+| `install-shellcheck` | Install ShellCheck so the shellcheck rule can run | `true` |
 | `args` | Additional arguments to pass to ghasec | |
 
 ### Example
@@ -35,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: koki-develop/ghasec-action@v1.0.2
+      - uses: koki-develop/ghasec-action@v1.1.1
 ```
 <!-- x-release-please-end -->
 
